@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PromptVeil — Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for PromptVeil Chrome Extension. 100% local processing, zero servers, zero tracking." />
+  <title>PromptVeil Studio — Privacy Policy (Zero-Server Local Architecture)</title>
+  <meta name="description" content="Official Privacy Policy for PromptVeil Studio v5.0 across Chrome, Microsoft Edge, Firefox, VS Code, Cursor, and Local MCP. 100% on-device processing, zero servers, zero telemetry." />
   <style>
     :root {
       --bg: #fafafa;
       --surface: #ffffff;
       --border: #e4e4e7;
       --text: #18181b;
-      --secondary: #52525b;
+      --secondary: #3f3f46;
       --muted: #71717a;
       --ok: #059669;
       --ok-soft: #ecfdf5;
@@ -27,10 +27,7 @@
       padding: 40px 20px 72px;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+    .wrap { max-width: 760px; margin: 0 auto; }
     header {
       display: flex;
       align-items: center;
@@ -40,11 +37,7 @@
       border-bottom: 1px solid var(--border);
       margin-bottom: 32px;
     }
-    .brand {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
+    .brand { font-size: 18px; font-weight: 750; letter-spacing: -0.02em; }
     .lang-toggle {
       display: inline-flex;
       gap: 4px;
@@ -59,46 +52,32 @@
       color: var(--secondary);
       font-family: inherit;
       font-size: 12px;
-      font-weight: 600;
-      padding: 5px 10px;
+      font-weight: 650;
+      padding: 5px 11px;
       border-radius: 6px;
       cursor: pointer;
     }
     .lang-btn.active {
       background: #ffffff;
       color: var(--text);
-      box-shadow: 0 1px 2px rgba(24,24,27,0.06);
+      box-shadow: 0 1px 2px rgba(24,24,27,0.08);
     }
     .pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 999px;
       background: var(--ok-soft);
       border: 1px solid var(--ok-border);
       color: #065f46;
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 650;
       margin-bottom: 14px;
     }
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--ok);
-    }
-    h1 {
-      font-size: 30px;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 8px;
-    }
-    .meta {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 28px;
-    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+    h1 { font-size: 30px; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 8px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -106,23 +85,10 @@
       padding: 22px 24px;
       margin-bottom: 16px;
     }
-    h2 {
-      font-size: 16px;
-      font-weight: 650;
-      letter-spacing: -0.01em;
-      margin-bottom: 8px;
-    }
-    p, li {
-      font-size: 14.5px;
-      color: var(--secondary);
-    }
-    ul {
-      padding-left: 20px;
-      margin-top: 8px;
-    }
-    li + li {
-      margin-top: 6px;
-    }
+    h2 { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 8px; }
+    p, li { font-size: 14.5px; color: var(--secondary); }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li + li { margin-top: 6px; }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 12.5px;
@@ -144,101 +110,103 @@
 <body>
   <div class="wrap">
     <header>
-      <span class="brand">PromptVeil</span>
-      <div class="lang-toggle" role="tablist" aria-label="Language">
+      <span class="brand">PromptVeil Studio</span>
+      <div class="lang-toggle" role="group" aria-label="Language">
         <button class="lang-btn active" id="btnEn" type="button">English</button>
         <button class="lang-btn" id="btnTr" type="button">Türkçe</button>
       </div>
     </header>
 
-    <!-- ENGLISH -->
+    <!-- ENGLISH (DEFAULT GLOBAL VIEW) -->
     <main id="contentEn">
-      <div class="pill"><span class="dot"></span>100% Local Processing &bull; Zero Servers</div>
+      <div class="pill"><span class="dot"></span>100% On-Device Processing &bull; Zero Cloud Servers &bull; 0 Bytes Prompt Telemetry</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: December 22, 2026 &bull; Applies to PromptVeil Chrome &amp; Edge Extension (v2.2.0)</p>
+      <p class="meta">Last updated: December 24, 2026 &bull; Applies to PromptVeil Studio v5.0.0 (Chrome, Microsoft Edge, Firefox, VS Code / Cursor Extension &amp; Local MCP Server)</p>
 
       <div class="card">
-        <h2>1. Core Principle: Zero Data Collection</h2>
-        <p>PromptVeil is engineered so that <strong>your text, documents, and sensitive data never leave your device</strong>. All masking, detection, restoration, and optional live paste alerts execute 100% locally inside your browser memory.</p>
+        <h2>1. Core Principle: Zero Collection of Prompts, Documents, or Images</h2>
+        <p>PromptVeil Studio is architected so that <strong>your prompts, Office documents (.docx, .xlsx, .pptx), CSV spreadsheets, screenshots, and personal or corporate data never leave your device</strong>. Every detection rule, natural alias swap, format-preserving file rebuild, EXIF metadata removal, SHA-256 audit receipt, and AI reply restoration executes 100% locally in your browser or editor memory.</p>
       </div>
 
       <div class="card">
-        <h2>2. Data Stored Locally on Your Device</h2>
-        <p>PromptVeil uses Chrome's local extension storage (<code>chrome.storage.local</code>) strictly to save:</p>
+        <h2>2. Data Stored Strictly on Your Device</h2>
+        <p>PromptVeil uses local extension storage (<code>chrome.storage.local</code> / browser local storage / VS Code workspace state) exclusively on your own machine to store:</p>
         <ul>
-          <li>Your interface preferences (theme, language, and detection toggles).</li>
-          <li>Custom terms you manually add to your Vault dictionary.</li>
-          <li>Your active session token map (so the Restore tab can convert placeholders back to originals).</li>
-          <li>Your daily free-tier usage counter (resetting locally each day) and Pro license status.</li>
+          <li>Interface preferences (theme, offline font, UI language, compliance profile, and detector toggles).</li>
+          <li>Custom terms or regex patterns you manually save in your local Custom Dictionary (Vault).</li>
+          <li>Your temporary local session token/alias mapping so you can restore AI replies in one click or optionally on screen.</li>
+          <li>Your daily free-tier usage counter (resetting locally at midnight) and activated Pro license status.</li>
         </ul>
-        <p style="margin-top: 10px;">None of this data is transmitted to the developer or any third party. Uninstalling the extension or resetting the session deletes it from your browser.</p>
+        <p style="margin-top: 10px;">None of this data is ever transmitted to PromptVeil servers (we operate zero backend servers for text processing) or to any third party. Clearing the session or uninstalling the extension removes it from your device.</p>
       </div>
 
       <div class="card">
-        <h2>3. Browser Permissions &amp; Scoped Site Access</h2>
+        <h2>3. Browser Permissions &amp; Scoped Host Access</h2>
         <ul>
-          <li><code>storage</code> &mdash; Saves settings, Vault terms, and session mapping locally.</li>
-          <li><code>sidePanel</code> &mdash; Allows pinning PromptVeil beside your browser tabs.</li>
-          <li><strong>Live Paste Guard (optional, local-only):</strong> Content scripts run only on <code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>gemini.google.com</code>, and <code>claude.ai</code> to detect accidentally pasted sensitive patterns (such as IBANs, API keys, emails, or national IDs) before you send them. Detection happens entirely in memory with zero network requests.</li>
+          <li><code>storage</code> &mdash; Saves preferences, local dictionary entries, and temporary session alias mappings locally on your device.</li>
+          <li><code>sidePanel</code> / <code>sidebar_action</code> &mdash; Allows opening PromptVeil Studio inside the browser Side Panel alongside your active AI chat tab.</li>
+          <li><code>contextMenus</code>, <code>activeTab</code> &amp; <code>scripting</code> &mdash; Invoked strictly when you explicitly click <em>"Mask &amp; Copy with PromptVeil"</em> in the right-click menu on highlighted text to copy the locally masked text to your clipboard and show a brief confirmation toast.</li>
+          <li><strong>Scoped AI Chat Guard &amp; Optional Reply Restoration (Local-Only):</strong> Content scripts run locally only on supported AI chat domains (<code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>gemini.google.com</code>, <code>claude.ai</code>, <code>chat.deepseek.com</code>, <code>perplexity.ai</code>, <code>copilot.microsoft.com</code>, <code>grok.com</code>, and <code>chat.mistral.ai</code>) to provide real-time local PII warnings, accidental Enter-send protection, file-upload reminders, and user-enabled local reply restoration. Zero bytes are sent externally.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>4. External Services &amp; Tracking</h2>
-        <p>PromptVeil contains <strong>no analytics, no advertising SDKs, no cookies, no telemetry, and no remote code execution</strong>. If you optionally purchase a Pro license, license verification communicates exclusively with the payment provider (e.g., Lemon Squeezy or Paddle) using only the license key you enter&mdash;never your documents or masked text.</p>
+        <h2>4. License Key Activation (Polar.sh) &amp; Zero Analytics</h2>
+        <p>PromptVeil contains <strong>no analytics SDKs, no advertising trackers, no cookies, no telemetry, and no remote code execution</strong>. Free users never make any external network request. Only when a user manually submits a paid Pro, Office, or Business license key for activation does the extension send a single HTTPS request to our Merchant of Record, <strong>Polar.sh</strong> (<code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>), containing solely the license key string and organization identifier&mdash;never any prompt, document, or personal data.</p>
       </div>
 
       <div class="card">
         <h2>5. Contact</h2>
-        <p>If you have questions about this Privacy Policy, please contact the publisher via the support link listed on the PromptVeil Chrome Web Store page or GitHub repository.</p>
+        <p>For questions regarding this Privacy Policy or enterprise compliance inquiries, please contact the publisher via the official support link on the Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons listing, or GitHub repository.</p>
       </div>
     </main>
 
     <!-- TURKISH -->
     <main id="contentTr" class="hidden" lang="tr">
-      <div class="pill"><span class="dot"></span>%100 Lokal İşlem &bull; Sıfır Sunucu</div>
+      <div class="pill"><span class="dot"></span>%100 Cihaz İçi İşleme &bull; Sıfır Bulut Sunucu &bull; 0 Byte Veri Telemetrisi</div>
       <h1>Gizlilik Politikası</h1>
-      <p class="meta">Son güncelleme: 22 Aralık 2026 &bull; PromptVeil Chrome &amp; Edge Eklentisi (v2.2.0) için geçerlidir</p>
+      <p class="meta">Son güncelleme: 24 Aralık 2026 &bull; PromptVeil Studio v5.0.0 (Chrome, Microsoft Edge, Firefox, VS Code / Cursor Eklentisi ve Yerel MCP Sunucusu)</p>
 
       <div class="card">
-        <h2>1. Temel İlke: Sıfır Veri Toplama</h2>
-        <p>PromptVeil, <strong>metinlerinizin, belgelerinizin ve hassas verilerinizin cihazınızdan asla çıkmaması</strong> için tasarlanmıştır. Tüm maskeleme, algılama, geri dönüştürme ve canlı yapıştırma uyarıları %100 tarayıcı belleğinizde yerel olarak çalışır.</p>
+        <h2>1. Temel İlke: Metin, Belge ve Görsellerde Sıfır Veri Toplama</h2>
+        <p>PromptVeil Studio, <strong>istemlerinizin, Office belgelerinizin (.docx, .xlsx, .pptx), CSV tablolarınızın, ekran görüntülerinizin ve kişisel veya kurumsal sırlarınızın cihazınızdan asla dışarı çıkmaması</strong> prensibiyle geliştirilmiştir. Tüm algılama kuralları, doğal takma isim dönüşümleri, biçim koruyan belge oluşturma, EXIF temizleme, SHA-256 kanıt sertifikası üretimi ve yanıt geri dönüştürme işlemleri %100 cihazınızın yerel belleğinde çalışır.</p>
       </div>
 
       <div class="card">
-        <h2>2. Cihazınızda Yerel Olarak Saklanan Veriler</h2>
-        <p>PromptVeil, Chrome'un yerel depolama alanını (<code>chrome.storage.local</code>) yalnızca şu bilgiler için kullanır:</p>
+        <h2>2. Yalnızca Cihazınızda Yerel Olarak Saklanan Veriler</h2>
+        <p>PromptVeil, tarayıcınızın yerel depolama alanını (<code>chrome.storage.local</code>) yalnızca şu bilgileri kendi bilgisayarınızda tutmak için kullanır:</p>
         <ul>
-          <li>Arayüz tercihleriniz (tema, dil ve algılama kuralları).</li>
-          <li>Sözlük sekmesine kendi eklediğiniz özel terimler.</li>
-          <li>Geri Dönüştür sekmesinin çalışması için gereken aktif oturum eşleşme haritası.</li>
-          <li>Günlük ücretsiz kullanım sayacınız (her gün yerelde sıfırlanır) ve Pro lisans durumunuz.</li>
+          <li>Arayüz tercihleriniz (seçili tema, çevrimdışı yazı tipi, dil, sektör uyum profili ve algılama anahtarları).</li>
+          <li>Özel Sözlük (Vault) bölümüne kendi eklediğiniz kelimeler veya kurumsal kalıplar.</li>
+          <li>Yapay zeka yanıtlarını tek tıkla veya ekranda otomatik geri döndürebilmeniz için gereken geçici oturum eşleşme haritası.</li>
+          <li>Günlük ücretsiz kullanım sayacınız (her gün cihaz içinde sıfırlanır) ve Pro lisans aktivasyon durumunuz.</li>
         </ul>
-        <p style="margin-top: 10px;">Bu verilerin hiçbiri geliştiriciye veya üçüncü taraflara gönderilmez. Eklentiyi kaldırdığınızda veya oturumu sıfırladığınızda veriler tarayıcınızdan silinir.</p>
+        <p style="margin-top: 10px;">Bu bilgilerin hiçbiri geliştiriciye veya üçüncü taraflara aktarılmaz. Oturumu sıfırladığınızda veya eklentiyi kaldırdığınızda tüm yerel veriler tarayıcınızdan silinir.</p>
       </div>
 
       <div class="card">
-        <h2>3. Tarayıcı İzinleri ve Kapsamlı Site Erişimi</h2>
+        <h2>3. Tarayıcı İzinleri ve Sınırlı Alan Adı Erişimi</h2>
         <ul>
-          <li><code>storage</code> &mdash; Ayarları, sözlük terimlerini ve oturum haritasını yerelde saklar.</li>
-          <li><code>sidePanel</code> &mdash; PromptVeil'i tarayıcı sekmelerinizin yanında sabitlemenize olanak tanır.</li>
-          <li><strong>Canlı Yapıştırma Koruması (isteğe bağlı, tamamen lokal):</strong> İçerik betikleri yalnızca <code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>gemini.google.com</code> ve <code>claude.ai</code> sitelerinde çalışır ve göndermeden önce yanlışlıkla yapıştırılan hassas kalıpları (IBAN, API anahtarı, e-posta, kimlik numarası vb.) bellek içinde tespit eder. Dış ağ isteği yapılmaz.</li>
+          <li><code>storage</code> &mdash; Ayarları, özel sözlüğü ve geçici oturum eşleşmelerini yalnızca cihaz içinde saklar.</li>
+          <li><code>sidePanel</code> / <code>sidebar_action</code> &mdash; PromptVeil Studio'yu aktif yapay zeka sekmenizin yanında yan panel olarak açmanızı sağlar.</li>
+          <li><code>contextMenus</code>, <code>activeTab</code> ve <code>scripting</code> &mdash; Yalnızca seçili bir metin üzerinde sağ tıklayıp <em>"PromptVeil ile Maskele ve Kopyala"</em> komutunu kendiniz tetiklediğinizde yerel maskelenmiş metni panoya kopyalamak ve kısa bildirim göstermek için kullanılır.</li>
+          <li><strong>Canlı Yapay Zeka Sohbet Kalkanı ve İsteğe Bağlı Otomatik Yanıt Dönüşümü (Tamamen Lokal):</strong> İçerik betikleri yalnızca desteklenen 8 yapay zeka sohbet sitesinde (<code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>gemini.google.com</code>, <code>claude.ai</code>, <code>chat.deepseek.com</code>, <code>perplexity.ai</code>, <code>copilot.microsoft.com</code>, <code>grok.com</code> ve <code>chat.mistral.ai</code>) yerel olarak çalışır; dış ağa hiçbir veri göndermez.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>4. Dış Servisler ve Takip</h2>
-        <p>PromptVeil içinde <strong>analitik, reklam yazılımı, çerez, telemetri veya uzaktan kod yürütme yoktur</strong>. İsteğe bağlı Pro lisans satın almanız durumunda doğrulama yalnızca girdiğiniz lisans anahtarıyla ödeme sağlayıcısı üzerinden yapılır; belgeleriniz veya maskelenen metinleriniz asla gönderilmez.</p>
+        <h2>4. Lisans Doğrulama (Polar.sh) ve Sıfır Analitik</h2>
+        <p>PromptVeil içerisinde <strong>analitik, reklam takipçisi, çerez, telemetri veya uzaktan kod yürütme kesinlikle bulunmaz</strong>. Ücretsiz kullanımda hiçbir dış ağ isteği yapılmaz. Yalnızca kullanıcı kendi isteğiyle bir Pro/Ofis lisans anahtarı girdiğinde, ödeme altyapısı sağlayıcımız <strong>Polar.sh</strong> (<code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>) adresine sadece girilen lisans anahtarı kodu doğrulanmak üzere iletilir; hiçbir metin veya belge içeriği gönderilmez.</p>
       </div>
 
       <div class="card">
         <h2>5. İletişim</h2>
-        <p>Bu Gizlilik Politikası ile ilgili sorularınız için PromptVeil Chrome Web Store sayfasında veya GitHub deposunda yer alan destek bağlantısını kullanabilirsiniz.</p>
+        <p>Bu Gizlilik Politikası veya kurumsal uyumluluk sorularınız için Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons mağaza sayfalarımızdaki veya GitHub depomuzdaki resmi destek bağlantısı üzerinden bizimle iletişime geçebilirsiniz.</p>
       </div>
     </main>
 
     <footer>
-      PromptVeil &mdash; Local AI Privacy Mask. This page collects no cookies or analytics.
+      PromptVeil Studio v5.0.0 &mdash; 100% Client-Side Zero-Server AI Privacy Suite. This page uses zero cookies or analytics.
     </footer>
   </div>
 
@@ -260,9 +228,6 @@
 
       btnEn.addEventListener("click", function () { setLang("en"); });
       btnTr.addEventListener("click", function () { setLang("tr"); });
-
-      var browserLang = (navigator.language || "en").toLowerCase();
-      if (browserLang.indexOf("tr") === 0) setLang("tr");
     })();
   </script>
 </body>
